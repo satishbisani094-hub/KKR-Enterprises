@@ -12,6 +12,11 @@ import Footer from './components/Footer';
 import Cart from './components/Cart';
 import { MessageSquare, Phone, CheckCircle2, TicketCheck, Train, X } from 'lucide-react';
 
+import heroImg from './assets/images/railway_catering_hero_1781110848071.png';
+import mealsImg from './assets/images/indian_veg_meal_1781110866284.png';
+import biryaniImg from './assets/images/indian_biryani_1781110883576.png';
+import snacksImg from './assets/images/indian_snacks_1781110899018.png';
+
 export default function App() {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
@@ -149,11 +154,7 @@ export default function App() {
     }
   };
 
-  // Generated images
-  const heroImg = '/src/assets/images/railway_catering_hero_1781110848071.png';
-  const mealsImg = '/src/assets/images/indian_veg_meal_1781110866284.png';
-  const biryaniImg = '/src/assets/images/indian_biryani_1781110883576.png';
-  const snacksImg = '/src/assets/images/indian_snacks_1781110899018.png';
+
 
   const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
