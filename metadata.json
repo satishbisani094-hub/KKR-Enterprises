@@ -1,0 +1,6 @@
+{
+  "name": "KKR Enterprises Trains Catering & Services",
+  "description": "Fresh, hygienic, and affordable food delivery for train passengers at Secunderabad and across Telangana. Quick orders, groups, and event catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
