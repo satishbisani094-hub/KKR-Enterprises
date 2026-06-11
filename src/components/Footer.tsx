@@ -11,7 +11,6 @@ export default function Footer() {
     { name: 'Home', href: '#home' },
     { name: 'About Us', href: '#about' },
     { name: 'Train Menu', href: '#menu' },
-    { name: 'Catering Services', href: '#services' },
     { name: 'Contact Us', href: '#contact' },
   ];
 

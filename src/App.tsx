@@ -5,7 +5,6 @@ import Hero from './components/Hero';
 import AboutUs from './components/AboutUs';
 import Menu from './components/Menu';
 import MenuDispatcher from './components/MenuDispatcher';
-import Services from './components/Services';
 import Tracker from './components/EnquiriesList';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -181,9 +180,6 @@ export default function App() {
 
       {/* 3. About Us details */}
       <AboutUs />
-
-      {/* 5. Services specifications */}
-      <Services />
 
       {/* 7. Tracker segment of Local enquiries entries */}
       <Tracker

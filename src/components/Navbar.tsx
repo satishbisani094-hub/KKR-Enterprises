@@ -26,7 +26,6 @@ export default function Navbar({ cartItemCount, onOpenCart }: NavbarProps) {
     { name: 'Home', href: '#home' },
     { name: 'About Us', href: '#about' },
     { name: 'Our Menu', href: '#menu' },
-    { name: 'Services', href: '#services' },
     { name: 'Contact', href: '#contact' },
   ];
 
