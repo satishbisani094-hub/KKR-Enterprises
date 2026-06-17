@@ -24,8 +24,8 @@ export default function Navbar({ cartItemCount, onOpenCart }: NavbarProps) {
 
   const navLinks = [
     { name: 'Home', href: '#home' },
-    { name: 'About Us', href: '#about' },
     { name: 'Our Menu', href: '#menu' },
+    { name: 'About Us', href: '#about' },
     { name: 'Contact', href: '#contact' },
   ];
 
